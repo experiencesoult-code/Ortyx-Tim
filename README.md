@@ -4,13 +4,13 @@ Aplikasi Android untuk mengelola beberapa AI staff dalam satu tempat, termasuk g
 
 ## Download
 
-Download APK resmi terbaru dari halaman **Releases**:
+**[Download Ortyx Tim v1.3](https://license.wacek.web.id/download/Ortyx_Tim_Jual_v1.3.apk)**
 
-https://github.com/experiencesoult-code/ortyx-tim/releases/latest
+SHA-256: `85f3e0ca9d7787fea8efda6cfb0419636e6a236cc112b49bea3c8a7e18cca257`
 
 ## Cara instal
 
-1. Download file APK terbaru dari Releases.
+1. Download file APK dari link di atas.
 2. Buka file APK dan izinkan instalasi dari browser/file manager bila Android meminta.
 3. Login memakai akun Muse, Antigravity, atau ChatGPT milik sendiri.
 
