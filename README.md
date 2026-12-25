@@ -4,7 +4,9 @@ Aplikasi Android untuk mengelola beberapa AI staff dalam satu tempat, termasuk g
 
 ## Download
 
-**[Download Ortyx Tim v1.3](https://license.wacek.web.id/download/Ortyx_Tim_Jual_v1.3.apk)**
+**[Download Ortyx Tim v1.3](https://drive.usercontent.google.com/download?id=11R2K4auUnhh2dLiqOm5da4DAkPWRNQ0y&export=download&confirm=t)**
+
+Halaman file Google Drive: https://drive.google.com/file/d/11R2K4auUnhh2dLiqOm5da4DAkPWRNQ0y/view?usp=drivesdk
 
 SHA-256: `85f3e0ca9d7787fea8efda6cfb0419636e6a236cc112b49bea3c8a7e18cca257`
 
